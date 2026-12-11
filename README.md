@@ -60,3 +60,22 @@ Aporto compromiso con las tareas asignadas, disposición para colaborar con mis 
 ### Lo que debo mejorar
 
 Debo mejorar la confianza al expresar mis ideas y participar con mayor seguridad durante las actividades y discusiones del equipo.
+
+---
+## 10 Diciembre - Bitácora - Misión 4: Comunicación eficaz
+
+### ¿Qué aprendí?
+
+Aprendí que una comunicación efectiva no es solo transmitir información, sino en asegurarse de que el mensaje sea entendido correctamente por la otra persona.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué al participar en la actividad de dar indicaciones para realizae un dibujo, practicando la forma de expresar ideas de manera más clara y adaptando el mensaje según la persona a la que iba dirigido.
+
+### ¿A qué me comprometo?
+
+Me comprometo a escuchar activamente, expresar mis ideas de forma clara, asegurarme de que la información sea comprensible para clientes y compañeros.
+
+### Commit 
+
+Cambiar mi forma de comunicarme con clientes y compañeros explicando los temas técnicos de manera más clara, utilizando un lenguaje adecuado para cada persona y verificando que el mensaje haya sido comprendido correctamente.
