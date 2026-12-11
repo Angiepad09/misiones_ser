@@ -15,6 +15,12 @@ Analizando mis acciones y decisiones, identificando situaciones en las que debo 
 ### ¿A qué me comprometo?
 Me comprometo a actuar con integridad, respetar el trabajo de los demás y desarrollar software de manera responsable.
 
+### Commit
+
+Compromiso 1: Me comprometo a respetar los derechos de autor citando las fuentes y reconociendo el trabajo de terceros cuando utilice código, documentación o recursos externos.
+
+Compromiso 2: Me comprometo a informar de manera oportuna los errores o problemas que identifique durante el desarrollo de software y colaborar activamente en su solución.
+
 ---
 ## 7 Diciembre - Bitácora - Misión 2: Liderazgo
 
@@ -31,3 +37,26 @@ Me comprometo a fortalecer mi capacidad de liderazgo, fomentar la participación
 
 ### Situación de etapa productiva donde podría liderar sin tener un cargo:
 Si en un proyecto nadie toma la iniciativa para organizar las tareas, alentaría a cada miembro del equipo a aportar ideas y ayudaría a coordinar las actividades.
+
+---
+## 9 Diciembre - Bitácora - Misión 3: Trabajo en equipo
+
+### ¿Qué aprendí?
+
+Aprendí la importancia del trabajo en equipo, cada rol tiene responsabilidades y la comunicación es fundamental para lograr cumplir el objetivo.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué participando, interpretando el rol asignado, colaborando con mi equipo, escuchando las ideas de los demás y contribuyendo al desarrollo de la solucion.
+
+### ¿A qué me comprometo?
+
+Me comprometo a comunicarme de forma más efectiva, colaborar activamente con mi equipo y asumir mis responsabilidades para contribuir al cumplimiento de las metas comunes.
+
+### Lo que aporto a un equipo
+
+Aporto compromiso con las tareas asignadas, disposición para colaborar con mis compañeros y apoyo en la búsqueda de soluciones para alcanzar los objetivos del equipo.
+
+### Lo que debo mejorar
+
+Debo mejorar la confianza al expresar mis ideas y participar con mayor seguridad durante las actividades y discusiones del equipo.
