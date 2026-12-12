@@ -79,3 +79,17 @@ Me comprometo a escuchar activamente, expresar mis ideas de forma clara, asegura
 ### Commit 
 
 Cambiar mi forma de comunicarme con clientes y compañeros explicando los temas técnicos de manera más clara, utilizando un lenguaje adecuado para cada persona y verificando que el mensaje haya sido comprendido correctamente.
+
+---
+## 11 Diciembre - Bitácora - Misión 5: Resolución de problemas
+
+### ¿Qué aprendí?
+
+Aprendí que para resolver problemas en equipo es importante identificar primero la causa del conflicto, escuchar diferentes puntos de vista y buscar soluciones. También comprendí que no todas las personas estarán dispuestas a colaborar, por lo que la forma en que se les aborda y nos comunicamos puede influir en el resultado.
+
+### ¿Cómo lo apliqué?
+Lo apliqué durante la actividad, analizando situaciones, identificando los tipos de conflicto, Además, la forma de comunicarse con otras personas puede afectar positiva o negativamente la resolución de un problema.
+
+### ¿A qué me comprometo?
+
+Me comprometo a analizar las situaciones antes de reaccionar, identificar las causas reales de los conflictos y utilizar una comunicación respetuosa y ayudar en la construcción de soluciones efectivas.
