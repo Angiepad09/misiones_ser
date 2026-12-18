@@ -94,6 +94,7 @@ Lo apliqué durante la actividad, analizando situaciones, identificando los tipo
 
 Me comprometo a analizar las situaciones antes de reaccionar, identificar las causas reales de los conflictos y utilizar una comunicación respetuosa y ayudar en la construcción de soluciones efectivas.
 
+---
 ## 14 Diciembre - Bitácora - Misión 6: Inteligencia emocional
 
 ### ¿Qué aprendí?
@@ -107,3 +108,20 @@ Durante la actividad reflexioné sobre cómo me sentía ese día. Reconocí que,
 ### ¿A qué me comprometo?
 
 Me comprometo a reconocer mis emociones y gestionar mejor la frustración, aprendiendo a tomar pausas cuando sea necesario, mantener la calma y buscar alternativas antes de rendirme.
+
+---
+## 15 de diciembre - Bitácora - Misión 7: Adaptabilidad 
+
+### ¿Qué aprendí?
+
+Aprendí que la adaptabilidad es fundamental en el entorno laboral, ya que pueden surgir cambios inesperados que afectan la planificación. También comprendí que es importante mantener una actitud abierta, analizar las nuevas necesidades y buscar alternativas para continuar cumpliendo los objetivos.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué durante una actividad en la que simulamos ser una empresa de desarrollo de software. Durante el ejercicio, el cliente modificaba constantemente los requerimientos del proyecto, por lo que debíamos analizar cada cambio, reorganizar nuestras ideas y buscar soluciones en equipo para adaptarnos a las nuevas condiciones.
+
+### ¿A qué me comprometo?
+
+Me comprometo a mantener una actitud positiva frente a los cambios, escuchar las nuevas necesidades y buscar soluciones antes de frustrarme. También procuraré mejorar mi capacidad para reorganizar tareas y aprender nuevas herramientas cuando las circunstancias lo requieran.
+
+
