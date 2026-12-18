@@ -139,12 +139,4 @@ Me comprometo a continuar fortaleciendo mis habilidades personales y profesional
 
 Durante las diferentes misiones pude reconocer mis fortalezas y los aspectos que necesito mejorar para mi desarrollo profesional. Considero que mi desempeño fue positivo, ya que participé en las actividades, analicé diferentes situaciones y aprendí de las experiencias compartidas.
 
-También identifiqué aspectos que debo fortalecer, especialmente la gestión de la frustración, la comunicación asertiva y la capacidad de adaptarme a los cambios.
-
-Estos aprendizajes me permitirán afrontar nuevos desafíos, colaborar con mis compañeros y desenvolverme de manera responsable durante mi etapa productiva.
-
-### Reflexión sobre mi versión profesional
-
-Durante las diferentes misiones pude reconocer mis fortalezas y los aspectos que necesito mejorar para mi desarrollo profesional. Considero que mi desempeño fue positivo, ya que participé en las actividades, analicé diferentes situaciones y aprendí de las experiencias compartidas.
-
 Estos aprendizajes me permitirán afrontar nuevos desafíos, colaborar con mis compañeros y desenvolverme de manera responsable durante mi etapa productiva.
