@@ -93,3 +93,17 @@ Lo apliqué durante la actividad, analizando situaciones, identificando los tipo
 ### ¿A qué me comprometo?
 
 Me comprometo a analizar las situaciones antes de reaccionar, identificar las causas reales de los conflictos y utilizar una comunicación respetuosa y ayudar en la construcción de soluciones efectivas.
+
+## 14 Diciembre - Bitácora - Misión 6: Inteligencia emocional
+
+### ¿Qué aprendí?
+
+Aprendí que reconocer nuestras emociones es importante para comprender cómo influyen en nuestras decisiones y comportamientos. También entendí que sentir frustración ante una dificultad es normal, pero lo importante es aprender a manejarla para que no afecte negativamente nuestras acciones.
+
+### ¿Cómo lo apliqué?
+
+Durante la actividad reflexioné sobre cómo me sentía ese día. Reconocí que, cuando algo no sale como espero, suelo insistir varias veces, pero si no consigo resolverlo, puedo llegar a frustrarme. En esos momentos prefiero tomarme un descanso y después volver a intentarlo o buscar ayuda.
+
+### ¿A qué me comprometo?
+
+Me comprometo a reconocer mis emociones y gestionar mejor la frustración, aprendiendo a tomar pausas cuando sea necesario, mantener la calma y buscar alternativas antes de rendirme.
