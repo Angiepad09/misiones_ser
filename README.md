@@ -124,4 +124,27 @@ Lo apliqué durante una actividad en la que simulamos ser una empresa de desarro
 
 Me comprometo a mantener una actitud positiva frente a los cambios, escuchar las nuevas necesidades y buscar soluciones antes de frustrarme. También procuraré mejorar mi capacidad para reorganizar tareas y aprender nuevas herramientas cuando las circunstancias lo requieran.
 
+## 15 de diciembre - Release 1.0
 
+### ¿Qué aprendí?
+Aprendí que para ser una buena profesional no basta con tener conocimientos técnicos, también es necesario desarrollar habilidades como la ética, el liderazgo, el trabajo en equipo, la comunicación, la resolución de problemas, la inteligencia emocional y la adaptabilidad.
+
+### ¿Cómo lo apliqué?
+Durante las diferentes misiones participé en actividades que me permitieron identificar mis fortalezas y reconocer aspectos que debo mejorar. Analicé situaciones, trabajé en equipo, practiqué la comunicación y enfrenté cambios inesperados, comprendiendo cómo estas habilidades se relacionan con el entorno laboral.
+
+### ¿A qué me comprometo?
+Me comprometo a continuar fortaleciendo mis habilidades personales y profesionales, mantener una actitud abierta al aprendizaje, mejorar mi comunicación y gestionar de manera más adecuada mis emociones durante mi etapa productiva.
+
+### Reflexión sobre mi versión profesional
+
+Durante las diferentes misiones pude reconocer mis fortalezas y los aspectos que necesito mejorar para mi desarrollo profesional. Considero que mi desempeño fue positivo, ya que participé en las actividades, analicé diferentes situaciones y aprendí de las experiencias compartidas.
+
+También identifiqué aspectos que debo fortalecer, especialmente la gestión de la frustración, la comunicación asertiva y la capacidad de adaptarme a los cambios.
+
+Estos aprendizajes me permitirán afrontar nuevos desafíos, colaborar con mis compañeros y desenvolverme de manera responsable durante mi etapa productiva.
+
+### Reflexión sobre mi versión profesional
+
+Durante las diferentes misiones pude reconocer mis fortalezas y los aspectos que necesito mejorar para mi desarrollo profesional. Considero que mi desempeño fue positivo, ya que participé en las actividades, analicé diferentes situaciones y aprendí de las experiencias compartidas.
+
+Estos aprendizajes me permitirán afrontar nuevos desafíos, colaborar con mis compañeros y desenvolverme de manera responsable durante mi etapa productiva.
